@@ -4,7 +4,7 @@
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
 <div align="right"><sub>Data through 2026-12-19 16:00 Asia/Taipei</sub></div>
-<div align="right"><sub>Service ends on 2027-01-02 15:42 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9WY01PZnU1RzM2ZGMiLCJleHAiOjE4NjA3MzkyMzl9.OizSXNWwKynCmC2nRP7hssAjDHJaocdHuyoxH2ye5-I">Subscribe here</a></sub></div>
+<div align="right"><sub>Service ended on 2026-12-01 08:00 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9WY01PZnU1RzM2ZGMiLCJleHAiOjE4NjA3Mzk1ODV9.p14tRwEzr83cBmgvPl2JNo3m4FtzE3bzEUryCoGgSts">Subscribe here</a></sub></div>
 
 ### Site loads · last 28 days
 
