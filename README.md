@@ -3,8 +3,7 @@
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-19 16:00 Asia/Taipei</sub></div>
-<div align="right"><sub>Service ended on 2026-12-01 08:00 Asia/Taipei. <a href="https://pk-blog-api.codemefinn.workers.dev/billing/subscribe?r=eyJ0IjoicmVzdWIiLCJzaXRlIjoic2l0ZV9WY01PZnU1RzM2ZGMiLCJleHAiOjE4NjA3Mzk1ODV9.p14tRwEzr83cBmgvPl2JNo3m4FtzE3bzEUryCoGgSts">Subscribe here</a></sub></div>
+<div align="right"><sub>Data through 2026-12-19 16:17 Asia/Taipei</sub></div>
 
 ### Site loads · last 28 days
 
@@ -14,24 +13,33 @@
    8 ┤                            
      ┤                            
    4 ┤                            
-     ┤                            
+     ┤                           ▄
    0 ┴────────────────────────────
-      11/21                  12/18
+      11/22                  12/19
 
-      0  -        Today so far
+      1  -        Today so far
       0  -        Yesterday
-      0  -        Last 7 days
-      0  -        Last 28 days
-      0           All time
+      1  new      Last 7 days
+      1  new      Last 28 days
+      1           All time
 
-avg 0.0/day · peak 0 on 11/21
+avg 0.0/day · peak 1 on 12/19
 ```
 
 <details>
 <summary>Heatmap · last 12 months (newest on the left)</summary>
 
 ```text
-(no data)
+   Dec
+Mo
+Tu
+We
+Th
+Fr
+Sa █
+Su
+
+Less · ░ ▒ ▓ █ More
 ```
 
 </details>
@@ -40,10 +48,10 @@ avg 0.0/day · peak 0 on 11/21
 <summary>Weekly loads (last 4 weeks)</summary>
 
 ```text
-11/21-11/27 ░░░░░░░░░░     0  -
-11/28-12/04 ░░░░░░░░░░     0  -
-12/05-12/11 ░░░░░░░░░░     0  -
-12/12-12/18 ░░░░░░░░░░     0  -
+11/22-11/28 ░░░░░░░░░░     0  -
+11/29-12/05 ░░░░░░░░░░     0  -
+12/06-12/12 ░░░░░░░░░░     0  -
+12/13-12/19 ██████████     1  new
 ```
 
 </details>
@@ -52,7 +60,6 @@ avg 0.0/day · peak 0 on 11/21
 <summary>Daily loads (last 14 days)</summary>
 
 ```text
-12/05 Sa ░░░░░░░░░░░░░░     0
 12/06 Su ░░░░░░░░░░░░░░     0
 12/07 Mo ░░░░░░░░░░░░░░     0
 12/08 Tu ░░░░░░░░░░░░░░     0
@@ -66,11 +73,12 @@ avg 0.0/day · peak 0 on 11/21
 12/16 We ░░░░░░░░░░░░░░     0
 12/17 Th ░░░░░░░░░░░░░░     0
 12/18 Fr ░░░░░░░░░░░░░░     0
+12/19 Sa ██████████████     1
 ```
 
 </details>
 
-### Sections · yesterday (12/18)
+### Sections · today so far (12/19)
 
 ```text
 (no section views)
@@ -90,6 +98,73 @@ avg 0.0/day · peak 0 on 11/21
 
 ```text
 (no section views)
+```
+
+</details>
+
+### By country · today so far (12/19)
+
+```text
+████████     1 -        Taiwan
+```
+
+<details>
+<summary><b>World map · last 28 days</b></summary>
+
+<img src="analytics/globe.svg" width="300" alt="Visitors by country">
+
+</details>
+
+<details>
+<summary>Countries · last 7 days</summary>
+
+```text
+████████     1 new      Taiwan
+```
+
+</details>
+
+<details>
+<summary>Countries · last 28 days</summary>
+
+```text
+████████     1 new      Taiwan
+```
+
+</details>
+
+<details>
+<summary>Continents · last 28 days</summary>
+
+```text
+████████     1 new      Asia
+```
+
+</details>
+
+### Devices · today so far (12/19)
+
+```text
+████████     1 -        100.0% Desktop
+░░░░░░░░     0 -          0.0% Mobile
+```
+
+<details>
+<summary>Devices · last 7 days</summary>
+
+```text
+████████     1 new      100.0% Desktop
+░░░░░░░░     0 -          0.0% Mobile
+```
+
+</details>
+
+<details>
+<summary>Devices · last 28 days</summary>
+
+```text
+████████     1 new      100.0% Desktop
+░░░░░░░░     0 -          0.0% Mobile
 ```
 
 </details>
