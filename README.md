@@ -3,7 +3,8 @@
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-19 16:17 Asia/Taipei</sub></div>
+<div align="right"><sub>Data through 2026-12-19 18:32 Asia/Taipei</sub></div>
+<div align="right"><sub>Your service ends on 2027-01-19 16:17 Asia/Taipei.</sub></div>
 
 ### Site loads · last 28 days
 
@@ -13,17 +14,17 @@
    8 ┤                            
      ┤                            
    4 ┤                            
-     ┤                           ▄
+     ┤                           █
    0 ┴────────────────────────────
       11/22                  12/19
 
-      1  -        Today so far
+      2  -        Today so far
       0  -        Yesterday
-      1  new      Last 7 days
-      1  new      Last 28 days
-      1           All time
+      2  new      Last 7 days
+      2  new      Last 28 days
+      2           All time
 
-avg 0.0/day · peak 1 on 12/19
+avg 0.1/day · peak 2 on 12/19
 ```
 
 <details>
@@ -51,7 +52,7 @@ Less · ░ ▒ ▓ █ More
 11/22-11/28 ░░░░░░░░░░     0  -
 11/29-12/05 ░░░░░░░░░░     0  -
 12/06-12/12 ░░░░░░░░░░     0  -
-12/13-12/19 ██████████     1  new
+12/13-12/19 ██████████     2  new
 ```
 
 </details>
@@ -73,7 +74,7 @@ Less · ░ ▒ ▓ █ More
 12/16 We ░░░░░░░░░░░░░░     0
 12/17 Th ░░░░░░░░░░░░░░     0
 12/18 Fr ░░░░░░░░░░░░░░     0
-12/19 Sa ██████████████     1
+12/19 Sa ██████████████     2
 ```
 
 </details>
@@ -105,11 +106,11 @@ Less · ░ ▒ ▓ █ More
 ### By country · today so far (12/19)
 
 ```text
-████████     1 -        Taiwan
+████████     2 -        Taiwan
 ```
 
 <details>
-<summary><b>World map · last 28 days</b></summary>
+<summary>World map · last 28 days</summary>
 
 <img src="analytics/globe.svg" width="300" alt="Visitors by country">
 
@@ -119,7 +120,7 @@ Less · ░ ▒ ▓ █ More
 <summary>Countries · last 7 days</summary>
 
 ```text
-████████     1 new      Taiwan
+████████     2 new      Taiwan
 ```
 
 </details>
@@ -128,7 +129,7 @@ Less · ░ ▒ ▓ █ More
 <summary>Countries · last 28 days</summary>
 
 ```text
-████████     1 new      Taiwan
+████████     2 new      Taiwan
 ```
 
 </details>
@@ -137,7 +138,7 @@ Less · ░ ▒ ▓ █ More
 <summary>Continents · last 28 days</summary>
 
 ```text
-████████     1 new      Asia
+████████     2 new      Asia
 ```
 
 </details>
@@ -145,7 +146,7 @@ Less · ░ ▒ ▓ █ More
 ### Devices · today so far (12/19)
 
 ```text
-████████     1 -        100.0% Desktop
+████████     2 -        100.0% Desktop
 ░░░░░░░░     0 -          0.0% Mobile
 ```
 
@@ -153,7 +154,7 @@ Less · ░ ▒ ▓ █ More
 <summary>Devices · last 7 days</summary>
 
 ```text
-████████     1 new      100.0% Desktop
+████████     2 new      100.0% Desktop
 ░░░░░░░░     0 -          0.0% Mobile
 ```
 
@@ -163,7 +164,7 @@ Less · ░ ▒ ▓ █ More
 <summary>Devices · last 28 days</summary>
 
 ```text
-████████     1 new      100.0% Desktop
+████████     2 new      100.0% Desktop
 ░░░░░░░░     0 -          0.0% Mobile
 ```
 
