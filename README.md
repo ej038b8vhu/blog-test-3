@@ -3,7 +3,7 @@
 ## Analytics
 
 <!-- ANALYTICS:START timezone=Asia/Taipei -->
-<div align="right"><sub>Data through 2026-12-19 21:00 Asia/Taipei</sub></div>
+<div align="right"><sub>Data through 2026-12-20 09:00 Asia/Taipei</sub></div>
 <div align="right"><sub>Your service ends on 2027-01-19 16:17 Asia/Taipei.</sub></div>
 
 ### Site loads · last 28 days
@@ -18,8 +18,8 @@
    0 ┴────────────────────────────
       11/22                  12/19
 
-      2  -        Today so far
-      0  -        Yesterday
+      0  -        Today so far
+      2  new      Yesterday
       2  new      Last 7 days
       2  new      Last 28 days
       2           All time
@@ -79,7 +79,7 @@ Less · ░ ▒ ▓ █ More
 
 </details>
 
-### Sections · today so far (12/19)
+### Sections · yesterday (12/19)
 
 ```text
 (no section views)
@@ -103,7 +103,7 @@ Less · ░ ▒ ▓ █ More
 
 </details>
 
-### By country · today so far (12/19)
+### By country · yesterday (12/19)
 
 ```text
 ████████     2 -        Taiwan
@@ -143,7 +143,7 @@ Less · ░ ▒ ▓ █ More
 
 </details>
 
-### Devices · today so far (12/19)
+### Devices · yesterday (12/19)
 
 ```text
 ████████     2 -        100.0% Desktop
